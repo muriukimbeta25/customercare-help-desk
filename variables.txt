@@ -1,0 +1,148 @@
+CUSTOMER SUPPORT / HELPDESK SYSTEM
+PHASE ONE OPERATIONS AND VARIABLES
+Language: VB.NET
+
+1. PHASE ONE OPERATIONS
+- Login and user access.
+- Capture customer name, email and phone number.
+- Create support tickets with a unique ticket ID.
+- Set ticket priority: Low, Medium, High or Urgent.
+- Assign tickets to support agents.
+- Record first response date/time and calculate response duration.
+- Track ticket status and resolution date/time.
+- View tickets and their progress.
+
+2. VARIABLE NAMING CONVENTION
+- Use camelCase, e.g. customerPhone and firstResponseTime.
+- Begin variable names with a lowercase letter.
+- Capitalise the first letter of each following word.
+- Use meaningful names that describe the stored value.
+- Do not use spaces in variable names.
+- Declare VB.NET variables using: Dim variableName As DataType.
+- Group variables by their purpose.
+
+3. LOGIN AND USER MANAGEMENT VARIABLES
+
+username As String
+' String is used because a username contains text, numbers or symbols.
+
+password As String
+' String is used because a password is entered as characters and symbols.
+' It is temporary input only, not a recommendation to store plain-text passwords.
+
+passwordHash As String
+' String is used because a password hash is represented by characters.
+
+userId As Integer
+' Integer is used because a simple user ID is a whole-number identifier.
+
+fullName As String
+' String is used because names contain letters and spaces.
+
+userRole As String
+' String is used because roles are text labels such as Administrator or SupportAgent.
+
+loginSuccessful As Boolean
+' Boolean is used because login either succeeds (True) or fails (False).
+
+isUserActive As Boolean
+' Boolean is used because an account is either active or inactive.
+
+4. CUSTOMER INFORMATION VARIABLES
+
+customerId As Integer
+' Integer is used because the customer ID is a whole-number identifier.
+
+customerName As String
+' String is used because a customer's name contains letters and spaces.
+
+customerEmail As String
+' String is used because an email contains letters and symbols such as @.
+
+customerPhone As String
+' String is used because a phone number is an identifier, not a value for arithmetic.
+' String preserves leading zeroes and a country prefix such as +254.
+' Integer and Long are numeric types and can remove leading zeroes.
+
+5. TICKET MANAGEMENT VARIABLES
+
+ticketId As Integer
+' Integer is used because a ticket ID is a whole-number identifier.
+
+ticketTitle As String
+' String is used because a ticket title is text.
+
+ticketDescription As String
+' String is used because an issue description can contain sentences.
+
+ticketPriority As String
+' String is used because priority is a label: Low, Medium, High or Urgent.
+
+ticketStatus As String
+' String is used because status is a label such as Open, In Progress or Resolved.
+
+dateCreated As DateTime
+' DateTime is used because it stores the date and time a ticket was created.
+
+6. AGENT ASSIGNMENT VARIABLES
+
+agentId As Integer
+' Integer is used because an agent ID is a whole-number identifier.
+
+agentName As String
+' String is used because an agent's name is text.
+
+assignedAgent As String
+' String is used because it stores the assigned agent's name.
+
+assignmentDate As DateTime
+' DateTime is used because it records when a ticket was assigned.
+
+7. RESPONSE-TIME TRACKING VARIABLES
+
+firstResponseTime As DateTime
+' DateTime is used because it records the exact date and time of the first response.
+
+responseDurationMinutes As Double
+' Double is used because elapsed response time can include a fraction of a minute.
+
+responseDeadline As DateTime
+' DateTime is used because a response deadline is a date and time.
+
+responseWithinTarget As Boolean
+' Boolean is used because the response either meets the target or does not.
+
+8. RESOLUTION-TRACKING VARIABLES
+
+resolutionTime As DateTime
+' DateTime is used because it records the date and time a ticket is resolved.
+
+resolutionDurationHours As Double
+' Double is used because resolution time may contain decimal hours, e.g. 2.5.
+
+isResolved As Boolean
+' Boolean is used because a ticket is either resolved (True) or not (False).
+
+resolutionNotes As String
+' String is used because resolution notes are written explanations.
+
+9. DATA TYPE SUMMARY
+String: text, names, email addresses, phone numbers, descriptions and labels.
+Integer: whole-number identifiers and counts.
+Double: numeric values that may contain decimal places.
+Boolean: True/False conditions.
+DateTime: dates and times.
+
+IMPORTANT
+The source code uses the operational variables needed in Phase One. Some variables
+above are included as planned fields for future extensions.
+
+The starter program stores ticket records in memory. Records are cleared when the
+program closes; database storage can be added in a later phase.
+
+SECURITY
+Demonstration login:
+Username: admin
+Password: Helpdesk@123
+These credentials are for testing only. A real system must use secure password
+hashing and proper user management.
